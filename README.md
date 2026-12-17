@@ -1,6 +1,6 @@
-# LOTUS MIND Desktop • Motor Estatístico para Lotofácil
+# LOTUS MIND • Motor Estatístico para Lotofácil
 
-Aplicativo desktop para Windows desenvolvido por **Osmair Luis Pereira** (**RIAMSO Tecnologia**), reunindo análise estatística em tempo real, geração estratégica de jogos, bolão inteligente, conferidor automático e auditoria pós-sorteio.
+Aplicativo desktop para Windows e Linux desenvolvido por **Osmair Luis Pereira** (**RIAMSO Tecnologia**), reunindo análise estatística em tempo real, geração estratégica de jogos, bolão inteligente, conferidor automático e auditoria pós-sorteio.
 
 ---
 
