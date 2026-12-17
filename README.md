@@ -1,66 +1,47 @@
-# LOTUS MIND • Motor Estatístico para Lotofácil
+Desenvolvido por **Osmair Luis Pereira** | **RIAMSO Tecnologia**  
+*Transformando ideias em soluções.*
 
-Aplicativo desktop para Windows e Linux desenvolvido por **Osmair Luis Pereira** (**RIAMSO Tecnologia**), reunindo análise estatística em tempo real, geração estratégica de jogos, bolão inteligente, conferidor automático e auditoria pós-sorteio.
+> **Sobre este repositório:** O **LOTUS MIND** é um software comercial de **código fechado (proprietário)** construído com **Electron + React + Node.js**. Este repositório público é utilizado exclusivamente para a distribuição oficial dos instaladores e atualizações via **GitHub Releases**.
 
----
-
-## Principais Funcionalidades
-
-- **Análise em tempo real:** selecione suas 15 dezenas e visualize imediatamente o score, equilíbrio por faixas, pares e ímpares, soma, moldura, repetidas do último sorteio e simulação contra todo o histórico oficial.
-- **Motor Estatístico e Base 20:** identifica os números mais frequentes, os 3 fixos principais, os 2 azarões e os 5 grupos ABCDE, gerando 15 combinações ranqueadas.
-- **Análise Paralela e Aprendizado Contínuo:** audita cada concurso após o sorteio, identifica pontos cegos do motor e gera as opções aprendidas `APR1` e `APR2`.
-- **Bolão Inteligente:** cria variações diversificadas entre o seu jogo e o melhor jogo do motor, prontas para imprimir, salvar em TXT ou PDF e compartilhar no WhatsApp.
-- **Conferidor Automático:** compara seu jogo, favoritos, bolão e jogos do motor de uma só vez contra qualquer concurso ou resultado digitado na hora.
-- **Assistente Lotus:** balão flutuante interativo com sugestões de equilíbrio e atalho direto para a análise do último concurso.
-- **Modo Desktop e Licenciamento:** avaliação completa de 7 dias na primeira abertura e vínculo único por equipamento (HWID), com modo gratuito permanente para *Meu Jogo da Sorte* e *Estatística do melhor jogo para hoje*.
+> ⚠️ **Aviso:** O **LOTUS MIND** não é um jogo e não realiza apostas. É uma ferramenta desktop de análise estatística, simulação histórica e conferência automática de resultados da Lotofácil.
 
 ---
 
-## Como Rodar em Desenvolvimento
+## 📥 Download (Windows e Linux)
 
-### 1. Instalar dependências
+**[Acesse a página de Releases para baixar a versão mais recente](https://github.com/Osmair-riamso/Lotus-Mind-Releases)**
 
-```powershell
-npm install
-cd backend
-npm install
-cd ..\frontend
-npm install
-cd ..
-```
+### 🐧 Linux (`.AppImage` e `.deb`)
+* **Qualquer distribuição (`.AppImage`):**
+  ```bash
+  chmod +x "Lotus Mind-1.6.0.AppImage"
+  ./"Lotus Mind-1.6.0.AppImage"
+  ```
+  *(No Ubuntu 22.04+ sem `libfuse2`, execute com `--appimage-extract-and-run`. Para inspecionar o conteúdo antes de rodar, use `--appimage-extract`.)*
 
-### 2. Iniciar o aplicativo desktop (Electron + Vite + Backend integrado)
+* **Ubuntu / Debian / Mint (`.deb`):**
+  ```bash
+  sudo apt install ./lotus-mind-desktop_1.6.0_amd64.deb
+  ```
 
-```powershell
-npm run dev
-```
-
-### 3. Gerar o instalador `.exe` para Windows
-
-```powershell
-npm run dist
-```
-
-Os arquivos de instalação (NSIS e versão portátil) serão gerados na pasta `dist-electron/`.
+### 🪟 Windows (`.exe`)
+1. Baixe o instalador `Lotus Mind Setup 1.6.0.exe` na seção **Assets** do Release.
+2. **Sobre o aviso do Windows SmartScreen:** o executável ainda não possui certificado digital comercial (EV Code Signing), por isso o Windows pode exibir a tela de proteção. Caso confie na origem, clique em **"Mais informações"** → **"Executar mesmo assim"**.
+3. Novos usuários contam com **7 dias de teste gratuito**.
 
 ---
 
-## Estrutura do Projeto
+## ✨ Principais Recursos
 
-```text
-lotus-mind-desktop/
-├── electron/          # Processo principal e preload do Electron (janela, HWID, dados locais)
-├── backend/           # Servidor Express embutido e sincronização oficial da Lotofácil
-├── frontend/          # Interface React + Vite, motor estatístico, bolão e conferidor
-├── data/              # Base histórica inicial (bd-loto.json)
-└── package.json       # Scripts de execução e build do instalador Windows
-```
+* **Simulação Histórica (11 a 15 acertos):** avalia suas 15 dezenas ou a melhor combinação do motor contra todo o histórico de concursos.
+* **Motor Estatístico & Base 20 (Grupos ABCDE):** gera combinações equilibradas com dezenas fatoradas, fixas e azarões.
+* **Filtros Estratégicos:** Ímpar/Par, Soma Ideal, regra dos 9 repetidos e Moldura × Miolo.
+* **Gerador de Bolão e Conferidor Automático:** exportação para TXT, impressão/PDF e compartilhamento no WhatsApp.
+* **Atualização Automática:** verificação de novas versões diretamente via GitHub Releases.
 
 ---
 
-## Contato e Suporte
+## 💬 Feedback e Suporte
 
-- **Desenvolvedor:** Osmair Luis Pereira • RIAMSO Tecnologia
-- **E-mail:** [osmairprogramador@gmail.com](mailto:osmairprogramador@gmail.com)
-
-> ⚠️ *Esta aplicação é um auxílio técnico baseado em estatística histórica. Não há garantia de acertos.*
+Encontrou algum problema de compatibilidade (especialmente no Linux) ou tem sugestões?  
+Abra uma **Issue** na aba **Issues** deste repositório.
